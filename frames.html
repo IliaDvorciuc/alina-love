@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Video Frames</title>
+    <style>
+      body {
+        margin: 0;
+        background: #111;
+        color: #f5f5f5;
+        font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      }
+
+      main {
+        width: min(1180px, calc(100vw - 24px));
+        margin: 0 auto;
+        padding: 24px 0;
+      }
+
+      h1 {
+        margin: 0 0 18px;
+        font-size: 1.4rem;
+      }
+
+      .grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+        gap: 14px;
+      }
+
+      figure {
+        margin: 0;
+        border: 1px solid rgba(255, 255, 255, 0.14);
+        background: #1b1b1b;
+      }
+
+      img {
+        display: block;
+        width: 100%;
+        aspect-ratio: 9 / 16;
+        object-fit: cover;
+      }
+
+      figcaption {
+        padding: 8px 9px 9px;
+        font-size: 0.86rem;
+        color: rgba(255, 255, 255, 0.72);
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>Кадры из видео</h1>
+      <section class="grid">
+        <figure><img src="./frames/frame_00_0.00s.jpg" alt="0.00s" /><figcaption>0.00s</figcaption></figure>
+        <figure><img src="./frames/frame_01_0.91s.jpg" alt="0.91s" /><figcaption>0.91s</figcaption></figure>
+        <figure><img src="./frames/frame_02_1.82s.jpg" alt="1.82s" /><figcaption>1.82s</figcaption></figure>
+        <figure><img src="./frames/frame_03_2.72s.jpg" alt="2.72s" /><figcaption>2.72s</figcaption></figure>
+        <figure><img src="./frames/frame_04_3.63s.jpg" alt="3.63s" /><figcaption>3.63s</figcaption></figure>
+        <figure><img src="./frames/frame_05_4.54s.jpg" alt="4.54s" /><figcaption>4.54s</figcaption></figure>
+        <figure><img src="./frames/frame_06_5.45s.jpg" alt="5.45s" /><figcaption>5.45s</figcaption></figure>
+        <figure><img src="./frames/frame_07_6.35s.jpg" alt="6.35s" /><figcaption>6.35s</figcaption></figure>
+        <figure><img src="./frames/frame_08_7.26s.jpg" alt="7.26s" /><figcaption>7.26s</figcaption></figure>
+        <figure><img src="./frames/frame_09_8.17s.jpg" alt="8.17s" /><figcaption>8.17s</figcaption></figure>
+        <figure><img src="./frames/frame_10_9.08s.jpg" alt="9.08s" /><figcaption>9.08s</figcaption></figure>
+        <figure><img src="./frames/frame_11_9.99s.jpg" alt="9.99s" /><figcaption>9.99s</figcaption></figure>
+        <figure><img src="./frames/frame_12_10.89s.jpg" alt="10.89s" /><figcaption>10.89s</figcaption></figure>
+        <figure><img src="./frames/frame_13_11.80s.jpg" alt="11.80s" /><figcaption>11.80s</figcaption></figure>
+        <figure><img src="./frames/frame_14_12.71s.jpg" alt="12.71s" /><figcaption>12.71s</figcaption></figure>
+      </section>
+    </main>
+  </body>
+</html>
