@@ -20,7 +20,7 @@ const SETTINGS = {
   colors: ["#8f2233", "#a52b3f", "#bd344c", "#d14c55", "#7d1c2e"],
   nameMs: 2900,
   nameHoldMs: 2300,
-  heartMs: 4600,
+  heartMs: 7100,
 };
 
 let width = 0;
@@ -206,6 +206,7 @@ function buildParticles() {
     const nameVisible = index < namePoints.length;
     const namePoint = nameVisible ? namePoints[index] : { x: centerX, y: centerY };
     const startShell = 0.08 + point.shell * 0.08;
+    const nameDistanceFromCenter = Math.hypot(namePoint.x - centerX, namePoint.y - centerY);
 
     return {
       startX: centerX + (namePoint.x - centerX) * startShell + (Math.random() - 0.5) * 34,
@@ -215,8 +216,8 @@ function buildParticles() {
       nameVisible,
       targetX: point.x,
       targetY: point.y,
-      nameDelay: nameVisible ? Math.hypot(namePoint.x - centerX, namePoint.y - centerY) * 0.68 + Math.random() * 280 : 0,
-      heartDelay: point.shellIndex * 330 + point.shell * 620 + Math.random() * 340,
+      nameDelay: nameVisible ? nameDistanceFromCenter * 0.68 + Math.random() * 280 : 0,
+      heartDelay: nameDistanceFromCenter * 0.58 + point.shell * 430 + Math.random() * 220,
       size: isMobile ? 7.6 + Math.random() * 2.2 : 9.4 + Math.random() * 3.2,
       nameSize: isMobile ? 8.4 + Math.random() * 1.3 : 10.4 + Math.random() * 1.8,
       color: SETTINGS.colors[index % SETTINGS.colors.length],
